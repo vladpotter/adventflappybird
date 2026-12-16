@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://cdxrir3va7eve" path="res://player.tscn" id="1_0f027"]
 [ext_resource type="Texture2D" uid="uid://c0k4w6hhyv72f" path="res://bg.png" id="1_2c62f"]
+[ext_resource type="Script" uid="uid://lbnjscx0wday" path="res://main_scene.gd" id="1_gyfs4"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gyfs4"]
 texture = ExtResource("1_2c62f")
@@ -6410,7 +6411,11 @@ texture = ExtResource("1_2c62f")
 tile_size = Vector2i(18, 10)
 sources/0 = SubResource("TileSetAtlasSource_gyfs4")
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8q1g1"]
+size = Vector2(3000, 64)
+
 [node name="MainScene" type="Node2D" unique_id=1332072996]
+script = ExtResource("1_gyfs4")
 
 [node name="Parallax2D" type="Parallax2D" parent="." unique_id=482249480]
 repeat_size = Vector2(1152, 0)
@@ -6421,3 +6426,13 @@ tile_map_data = PackedByteArray("AADv/9f/AAAAAAAAAADv/9j/AAAAAAEAAADv/9n/AAAAAAI
 tile_set = SubResource("TileSet_8q1g1")
 
 [node name="player" parent="." unique_id=872162370 instance=ExtResource("1_0f027")]
+
+[node name="borders" type="StaticBody2D" parent="." unique_id=1491696191]
+
+[node name="ceiling" type="CollisionShape2D" parent="borders" unique_id=1305620896]
+position = Vector2(1194, -313)
+shape = SubResource("RectangleShape2D_8q1g1")
+
+[node name="floor" type="CollisionShape2D" parent="borders" unique_id=1656276935]
+position = Vector2(1207, 392)
+shape = SubResource("RectangleShape2D_8q1g1")
