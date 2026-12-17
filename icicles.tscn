@@ -5,43 +5,43 @@
 [ext_resource type="Texture2D" uid="uid://dl2iq3hpqjxl6" path="res://bottom.png" id="3_in00n"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8q1g1"]
-size = Vector2(214, 400)
+size = Vector2(214, 555)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gd78m"]
-size = Vector2(31, 200)
+size = Vector2(31, 263)
 
 [node name="icicles" type="Node2D" unique_id=19399462]
-position = Vector2(-2, -50)
+position = Vector2(-4, 3)
 script = ExtResource("1_bkk38")
 
 [node name="top" type="StaticBody2D" parent="." unique_id=1570964745]
 position = Vector2(0, -310)
 
 [node name="Sprite2D" type="Sprite2D" parent="top" unique_id=732161693]
-position = Vector2(77.00001, 39.999985)
-scale = Vector2(0.63125, 1.2499999)
+position = Vector2(77.00001, -106.75)
+scale = Vector2(0.63125, 1.7765626)
 texture = ExtResource("2_jimg1")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="top" unique_id=382801436]
-position = Vector2(75, 39)
+position = Vector2(79, -100)
 shape = SubResource("RectangleShape2D_8q1g1")
 
 [node name="bottom" type="StaticBody2D" parent="." unique_id=738707892]
 position = Vector2(0, 310)
 
 [node name="Sprite2D" type="Sprite2D" parent="bottom" unique_id=381235368]
-position = Vector2(77.00001, 39.999985)
-scale = Vector2(0.63125, 1.2499999)
+position = Vector2(77.00001, 144.50003)
+scale = Vector2(0.63125, 1.9031252)
 texture = ExtResource("3_in00n")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="bottom" unique_id=252615305]
-position = Vector2(75, 39)
+position = Vector2(75, 151)
 shape = SubResource("RectangleShape2D_8q1g1")
 
 [node name="scoreZone" type="Area2D" parent="." unique_id=1971380275]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="scoreZone" unique_id=1634780236]
-position = Vector2(10, 43)
+position = Vector2(10, 11.5)
 shape = SubResource("RectangleShape2D_gd78m")
 
 [connection signal="body_entered" from="scoreZone" to="." method="_on_score_zone_body_entered"]
