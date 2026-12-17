@@ -6408,6 +6408,7 @@ texture = ExtResource("1_2c62f")
 79:79/0 = 0
 
 [sub_resource type="TileSet" id="TileSet_8q1g1"]
+tile_shape = 2
 tile_size = Vector2i(18, 10)
 sources/0 = SubResource("TileSetAtlasSource_gyfs4")
 
@@ -6436,3 +6437,33 @@ shape = SubResource("RectangleShape2D_8q1g1")
 [node name="floor" type="CollisionShape2D" parent="borders" unique_id=1656276935]
 position = Vector2(1207, 392)
 shape = SubResource("RectangleShape2D_8q1g1")
+
+[node name="ui" type="CanvasLayer" parent="." unique_id=33726046]
+
+[node name="score" type="Label" parent="ui" unique_id=2113078027]
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = -48.0
+offset_top = 1.0
+offset_right = -48.0
+offset_bottom = 68.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 48
+text = "0"
+horizontal_alignment = 1
+
+[node name="message" type="Label" parent="ui" unique_id=161268380]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -24.0
+offset_top = 144.0
+offset_right = -24.0
+offset_bottom = -429.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 48
+text = "Press space or click to play!"
+horizontal_alignment = 1
