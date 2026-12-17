@@ -2,7 +2,7 @@ extends Node
 
 const icicles_scene = preload("res://icicles.tscn")
 
-const SPACING = 450.0
+const SPACING = 700.0
 const SPAWN_AHEAD = 1500.0
 const GAP_Y_MIN = 40.0
 const GAP_Y_MAX = 200.0

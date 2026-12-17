@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://cxbjfhsw64kix"]
+
+[ext_resource type="Texture2D" uid="uid://cwckoxaxcsd4d" path="res://New Piskel-6.png (3).png" id="1_fu7sn"]
+[ext_resource type="Texture2D" uid="uid://b80m86ywpcqb7" path="res://New Piskel-7.png (2).png" id="2_jix8l"]
+[ext_resource type="Texture2D" uid="uid://cdmlc7kv1f50m" path="res://New Piskel-5.png (3).png" id="3_glbon"]
+[ext_resource type="Script" uid="uid://bbf6mbi60rq17" path="res://label.gd" id="4_jix8l"]
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_8q1g1"]
+particle_flag_disable_z = true
+emission_shape = 3
+emission_box_extents = Vector3(600, 600, 1)
+gravity = Vector3(0, 98, 0)
+
+[sub_resource type="FontVariation" id="FontVariation_8q1g1"]
+variation_embolden = 2.0
+
+[node name="MainMenu" type="Node2D" unique_id=814762173]
+
+[node name="NewPiskel6_png(3)" type="Sprite2D" parent="." unique_id=1960774579]
+position = Vector2(-542.00024, 719.00006)
+scale = Vector2(7.4062505, 11.825)
+texture = ExtResource("1_fu7sn")
+
+[node name="NewPiskel7_png(2)" type="Sprite2D" parent="." unique_id=582782438]
+position = Vector2(1990.9999, 327)
+scale = Vector2(8.3875, 9.2)
+texture = ExtResource("2_jix8l")
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="." unique_id=126479264]
+position = Vector2(583.9999, 552)
+scale = Vector2(1.0000001, 1.0000001)
+amount = 50
+texture = ExtResource("3_glbon")
+process_material = SubResource("ParticleProcessMaterial_8q1g1")
+
+[node name="Button" type="Button" parent="." unique_id=1995027670]
+offset_left = 522.0
+offset_top = 414.0
+offset_right = 630.0
+offset_bottom = 491.0
+theme_override_font_sizes/font_size = 50
+text = "Play"
+
+[node name="Label" type="Label" parent="." unique_id=1129098869]
+offset_left = 314.0
+offset_top = 114.0
+offset_right = 891.0
+offset_bottom = 251.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = SubResource("FontVariation_8q1g1")
+theme_override_font_sizes/font_size = 100
+text = "Flappy Bird"
+script = ExtResource("4_jix8l")
+
+[connection signal="pressed" from="Button" to="Label" method="_on_button_pressed"]
